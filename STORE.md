@@ -23,3 +23,7 @@ Not moved: the world outlines (305.6 MB; W-DE 105.4 MB) stay on the KPC-Links `b
 a fine-grained token, owner KentuckyPortableClub, repository access KPC-Archive only, permission **Contents: Read and write**
 (release upload/replace + the index commit; Metadata: Read comes with it). If it is missing or cannot write, every workflow prints
 a warning and uses the KPC-Links release copy; nothing fails.
+
+**Dec 5 2026 (Brandon, 11:02 PM ET, step 2 of the slim-down):** the waiting room's one undo copy (`data/waiting/previous`, 368 files,
+74 MB) and `archive-manifest.json` were removed, and KPC-Data's `kpc-archive-rotate.yml` is gone, so nothing writes this repo's git
+any more. The waiting room's undo now says "no copy N back" when there is no archive copy (it never errors).
