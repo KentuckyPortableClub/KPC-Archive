@@ -78,7 +78,7 @@ Make them in bunches of 4 on one fork terminal. Short pole: 5 or 6 bunches, 7 ft
 
 ## Set it up in the field
 
-1. Lay the pole across two chairs, collapsed. Slide on, from the top: a hose clamp, the ground plate (tab pointing up the pole), the spacer, the driven plate, another hose clamp, then the spreaders, biggest hole first.
+1. Lay the pole across two chairs, collapsed. Slide on, from the top: a hose clamp, the ground plate (coax socket facing down), the spacer, the driven plate, another hose clamp, then the spreaders, biggest hole first.
 2. Tighten the bottom clamp near the base. Push the top clamp down on the driven plate as you tighten it, so the wires can't pull the plate up.
 3. Pull the pole out from the top, one section at a time, with a firm tug and twist.
 4. **Spreaders:** they sit on every other section, starting at the top of the second section from the bottom. Push each one down until it's snug. The lowest one is the guy plate.
