@@ -14,7 +14,7 @@ One wire antenna for four bands. Close the links to go lower in frequency, open 
 | link_30m.stl | 2 | 4 | 60% |
 | end_insulator.stl | 2 | 4 | 60% |
 | coax_choke_card.stl | 1 | 3 | 20% |
-| wire_winder.stl | 1 | 3 | 15% |
+| A winder from [wire winders](../wire-winders/) (medium or large) | 1 | 4 | 20% |
 
 **Print settings (any slicer):** PETG, 0.2 mm layers, nozzle 240 °C (245 first layer), bed 80 °C. Print flat as they load. No supports, no brim. Fan 30 to 50%, off for the first 3 layers.
 
@@ -22,8 +22,8 @@ One wire antenna for four bands. Close the links to go lower in frequency, open 
 
 - About 70 ft of wire, 18 to 22 AWG (stranded copper or copper-clad steel)
 - 1 BNC bulkhead jack (3/8" panel hole, the solder-cup kind)
-- 8 binding posts, 4 mm banana type (2 for the center, 6 for the links)
-- 3 dual banana plugs (3/4" spacing), used as link shorting plugs. A short wire with two banana plugs works too.
+- 14 binding posts, 4 mm banana type (2 for the center, 2 on each of the 6 links)
+- 6 dual banana plugs (3/4" spacing), one for each link, used as shorting plugs. A short wire with two banana plugs works too.
 - 25 ft of RG-316 coax with BNC ends
 - Rope for the ends and the center
 

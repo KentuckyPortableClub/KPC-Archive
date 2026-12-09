@@ -17,6 +17,8 @@ The STL files work in any slicer: Orca, Cura, PrusaSlicer or Creality Print.
 | [Wire winders](wire-winders/) | Three sizes with the KPC logo |
 | [Throw-line winder](throw-line-winder/) | Holds about 100 ft of throw line |
 
+**New designs.** Most of these have not been test-printed yet. Print one part and check the fit before you print the set, and tell us what needs changing.
+
 Print settings that work on our CR-10S Pro V2: PETG, 0.2 mm layers, nozzle 240 °C (245 first layer), bed 80 °C, fan 30 to 50% (off for the first 3 layers).
 
 Questions: ask in the club.
