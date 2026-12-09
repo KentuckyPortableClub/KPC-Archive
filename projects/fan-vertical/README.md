@@ -1,86 +1,100 @@
-# KPC Fan Vertical (DX Commander style), field version
+# KPC Fan Vertical (DX Commander style)
 
 ![how it goes together](diagram.png)
 
-One pole, several wires, no tuner. Each band gets its own quarter-wave wire running up a fiberglass pole. All the wires share one feed point, and the radio picks the right one by itself. Change bands by turning the dial.
+One pole, several wires, no tuner. Each band gets its own quarter-wave wire running up a fiberglass pole. All the wires bolt to one plate at the bottom, and the radio picks the right wire by itself. Change bands by turning the dial.
 
-The idea comes from Callum McCormick, M0MCX, and his DX Commander antennas. This is our home-made take on it, not his product. If you want one ready to go, buy his.
+This is a home-made copy of the layout Callum McCormick, M0MCX, uses on his DX Commander antennas: a ground plate for the radials, a driven plate for the wires, and spreader plates up the pole. The wire lengths below come from his user guides. It is not his product and we are not affiliated. If you want one ready to go, buy his.
 
 ## What to print
 
-![parts](parts.png)
+![plates](parts.png)
 
 | File | What it does | How many | Walls | Infill |
 |---|---|---|---|---|
-| feed_plate.stl | Straps to the bottom of the pole. Wires go on the top row of posts, radials on the bottom row, coax in the middle. | 1 | 4 | 40% |
-| spreader_14mm, 20, 26, 32, 40 | Slide down the pole and hold the wires apart | 3 or 4, sizes to fit your pole | 3 | 30% |
-| guy ring, tip eye, wire clips from the [mast kit](../mast-kit/) | Guys, and the 40 m wire at the top | 1 ring, 1 tip eye, 2 clips | | |
-| A winder for each wire from [wire winders](../wire-winders/) | Packing up | | | |
+| ground_plate_46mm or 60mm | Bottom plate. 6 bolts for radials, and the coax socket on the tab. | 1 | 5 | 50% |
+| spacer_46mm or 60mm | Ring that holds the two plates 40 mm apart | 1 | 3 | 30% |
+| driven_plate_46mm or 60mm | Top plate, 150 mm. 6 bolts for the wires and 1 for the lead from the coax socket. | 1 | 5 | 50% |
+| spreader_14, 20, 26, 32, 40, 48mm | Hold the wires apart up the pole. 12 slots, so 3, 4 or 6 wires space out evenly. 3 guy holes. | 3 | 4 | 40% |
+| tip eye and wire clips from the [mast kit](../mast-kit/) | For the 40 m wire at the top | 1 eye, 2 clips | | |
+
+**Which size?** Measure the bottom of your pole. Use the 46 mm set if it's under 45 mm, the 60 mm set if it's bigger. A loose fit is fine: clamps hold the plates.
 
 PETG, 0.2 mm layers, 240 °C, bed 80 °C. Everything prints flat with no supports and fits a 180 mm bed.
 
 ## What to buy
 
-- A telescoping fiberglass pole: 33 ft (10 m) for 40 m and up, or 23 ft (7 m) for 30 m and up. No carbon fiber.
-- About 250 ft of thin insulated wire, 18 to 22 AWG (wires plus radials)
-- 12 binding posts, 4 mm banana type (or M4 screws and wing nuts)
-- 1 BNC bulkhead jack
-- About 2 ft of bare copper wire for the two bus wires
-- Ring terminals or banana plugs for the wire ends
-- 2 velcro straps, hose clamps or big zip ties
-- Thin cord or shock cord, 3 guy lines, 3 stakes
+- A telescoping fiberglass pole: 30 to 33 ft for the full set, or 23 ft for the short set. No carbon fiber.
+- About 330 ft (100 m) of thin insulated wire, 18 to 20 AWG. Cut the wires first, then use the rest for radials.
+- 13 bolts, 1/4-20 x 3/4" (or M6 x 20), with washers and **wing nuts**
+- Fork or ring terminals for 1/4" bolts: 1 per wire, and 1 per bunch of radials
+- 1 SO-239 flange socket, 4 small M3 screws and nuts
+- About 3 ft of bare copper wire, 14 AWG (the two bus wires and the lead)
+- About 3 ft of 1/8" shock cord
+- 3 hose clamps to fit your pole
+- 3 guy lines and stakes, electrical tape
 
-## Wire lengths
+## Build the plates (once, at home)
 
-Cut each wire **6 inches long** and fold the extra back on itself. You tune by changing the fold, not by cutting.
+1. **Ground plate:** put a bolt in each of the 6 holes, thread up, with a washer and nut. Lay bare wire in the groove so it passes under every washer, all the way around. Mount the SO-239 on the tab with the coax side facing down. Join the bus wire to one of the SO-239's mounting screws.
+2. **Driven plate:** the same, with all 7 bolts and a full circle of bare wire in the groove.
+3. **The lead:** solder a short wire to the SO-239 center pin. Its other end goes under the nut on the 7th bolt of the driven plate (the one that sits between two others).
+4. Put wing nuts on all the bolts. Check with a meter: all driven bolts connect to the center pin, all ground bolts connect to the shell, and the two plates do not connect to each other.
 
-| Band | Length | 33 ft pole | 23 ft pole |
-|---|---|---|---|
-| 40 m | 36 ft | yes (also gives 15 m) | no |
-| 30 m | 23 ft 1 in | yes | yes, folds over the tip |
-| 20 m | 16 ft 6 in | yes | yes |
-| 17 m | 12 ft 11 in | yes | yes |
-| 15 m | 11 ft | free with 40 m | yes |
-| 12 m | 9 ft 5 in | yes | yes |
-| 10 m | 8 ft 3 in | yes | yes |
+## The wires
 
-The plate holds 6 wires. Fewer wires go up faster: 40, 20 and 10 gets you four bands with three wires.
+Put a fork terminal on one end of each wire. Cut them a little long, then fold the top end back and tape it. You tune by moving the fold, not by cutting.
 
-**Radials:** 8 to 12 wires, 11 ft 6 in each, laid on the ground like spokes. Two per post.
+**30 to 33 ft pole, the 3-wire field set (40, 20, 15 and 10 m):**
 
-## Build the feed plate (once, at home)
+| Wire | Cut it | Where it ends |
+|---|---|---|
+| 40 m (also gives 15 m) | 38 ft 3 in | Goes to the tip, through the tip eye, and folds back down. Start with the fold 30 ft 8 in from the plate. |
+| 20 m | 16 ft 6 in | Just under spreader 3 |
+| 10 m | 8 ft 4 in | Just under spreader 2 |
 
-1. Put 6 posts in the top row and 6 in the bottom row. Mount the BNC jack in the middle.
-2. On the back, run a bare wire along the top row, one loop under each nut. Solder its end to the BNC **center pin**.
-3. Run a second bare wire along the bottom row. Join it to the BNC **shell** (the solder lug under its nut).
-4. Make sure the two bus wires don't touch. Check with a meter: top posts to center pin, bottom posts to shell, and no connection between the rows.
+Want more bands? Add 30 m (about 23 ft 2 in), 17 m (13 ft) and 12 m (9 ft 6 in). These three are plain quarter-wave starting points, so expect to adjust them.
+
+**23 ft pole, the short set:**
+
+| Wire | Cut it | Notes |
+|---|---|---|
+| 40 m | 32 ft 11 in | Wind 14 turns of it around the pole, half-way between the driven plate and the first spreader, and tape them. Then up to the tip and back down about 6 ft. |
+| 20 m | 15 ft 8 in | |
+| 17 m | 12 ft 6 in | |
+| 15 m | 10 ft 6 in | |
+| 12 m | 10 ft | |
+| 10 m | 8 ft 8 in | |
+
+Pick any 3 to 6. The quickest park set is 40, 20 and 15.
+
+**Radials:** 20 wires, 11 ft 6 in each, in 5 bunches of 4 with one terminal per bunch. Fewer will work, but more is better. Just drop them on the ground like spokes.
 
 ## Set it up in the field
 
-1. Lay the pole down, collapsed. Slide the spreaders and the guy ring on from the top, biggest first.
-2. Strap the feed plate to the bottom section, about a foot off the ground.
-3. Pull the pole out one section at a time from the top. As each spreader's place comes up, run the wires through its edge slots.
-4. **40 m wire:** it goes all the way up, through the tip eye, and the extra folds back down the pole. Hold the fold with a wire clip.
-5. **Every other wire:** it stops below a spreader. Tie its end to the small hole in that spreader with a few inches of cord so it hangs straight with a little tension.
-6. Stand the pole up and stake the three guys. Plug in the wires, the radials and the coax.
-
-Put a spreader just above the end of each wire. Each one stops where the pole is as thick as its hole, so pick sizes that stop where you need them. A wrap of tape on the pole moves one higher.
+1. Lay the pole down, collapsed. Slide on, from the top: a hose clamp, the ground plate, the spacer, the driven plate, another hose clamp, then the spreaders, biggest hole first.
+2. Tighten the bottom clamp about 6 inches up the pole. Snug the top clamp down on the driven plate so the wires can't pull it up.
+3. Bolt the wires to the driven plate with the wing nuts. Space them evenly, with the 40 m wire across from the lead.
+4. Pull the pole out from the top, one section at a time, twisting each joint tight.
+5. **Guy plate:** the first spreader stops about 5 to 6 ft up. Tie the three guy lines to its guy holes. Hold it with the third hose clamp or a wrap of tape.
+6. As each spreader comes up, press each wire into a slot. A wire that ends below a spreader gets a 3 inch piece of shock cord: tie it to the wire's fold, stretch it, and press it into the slot with a knot on top.
+7. The 40 m wire goes through the tip eye and folds back down. Tape or clip the fold to the pole.
+8. Stand it up, stake the guys, spread the radials, plug in the coax.
 
 ## Tune it (first time only)
 
-Use an analyzer or the radio's SWR meter. Start with the longest wire and work to the shortest.
+Have **every** wire fitted while you tune. A missing wire changes the others.
 
-1. **40 m:** lengthen or shorten the wire at the bottom fold until SWR is lowest where you operate.
-2. **15 m:** now change only the fold at the top of the 40 m wire. A longer fold-back moves 15 m lower. It barely changes 40 m.
-3. **30, 20, 17, 12, 10 m:** adjust each wire's fold in turn.
-4. Go back and check 40 m once more. Mark each fold with tape so next time is quick.
-
-Low SWR without radials means something is wrong. More radials make it work better, not just match better.
+1. Start with 40 m, then 20 m, then the shorter ones.
+2. Too low in the band: shorten. Too high: lengthen. Rough guide per 100 kHz: 5 inches on 40 m, 1-3/8 inches on 20 m, 1/2 inch on 15 m.
+3. Moving a fold counts half, so move a fold twice as far as you'd cut.
+4. **15 m** comes from the fold-back at the top of the 40 m wire. Taking 4 inches off the fold-back moves 15 m up about 100 kHz and barely changes 40 m.
+5. When it's right, mark each fold and each spreader's place with tape or a marker. Next time it goes up in minutes.
 
 ## Good to know
 
-- Keep the wires from touching each other on the way up. The spreaders do this.
-- 100 W is fine. Keep people away from the wires when you transmit.
+- 100 W is fine. Keep people away from the wires and the plates when you transmit.
+- The plates are plastic, so the bus wires do the connecting. Check them now and then.
 - Take it down in high wind or lightning.
 
 KPC is an independent ham radio club. This project is not affiliated with DX Commander.

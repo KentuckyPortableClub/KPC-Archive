@@ -18,7 +18,7 @@ The STL files work in any slicer: Orca, Cura, PrusaSlicer or Creality Print.
 | [Throw-line winder](throw-line-winder/) | Holds about 100 ft of throw line |
 | [Radial plate](radial-plate/) | 8 radial posts on a plate under any 3/8-24 mount |
 | [Mast kit](mast-kit/) | Guy rings, tensioners, wire clips and tip eyes for a pole |
-| [Fan vertical](fan-vertical/) | DX Commander style multi-band vertical: feed plate, spreaders and a full how-to |
+| [Fan vertical](fan-vertical/) | DX Commander style multi-band vertical: ground plate, driven plate, spreaders and a full how-to |
 
 **New designs.** Most of these have not been test-printed yet. Print one part and check the fit before you print the set, and tell us what needs changing.
 
