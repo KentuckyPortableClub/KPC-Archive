@@ -24,6 +24,7 @@ PETG, 0.2 mm layers, 240 °C, bed 80 °C. Print flat, no supports.
 - 2 binding posts, 4 mm (ANT and GND)
 - 4 small screws, M3 x 8 (self-tapping) for the lid
 - 2 zip ties to hold the toroid
+- The box is 46 mm tall so the BNC and posts clear the toroid
 - About 65 ft of antenna wire for 40 m
 
 ## Build it
@@ -31,7 +32,7 @@ PETG, 0.2 mm layers, 240 °C, bed 80 °C. Print flat, no supports.
 1. **Wind the toroid:** 14 turns total. Make a tap at turn 2. The first 2 turns are the radio side, all 14 are the antenna side.
 2. **Wire it:** the start of the winding goes to the BNC shell and the GND post. The tap at turn 2 goes to the BNC center pin. The end of turn 14 goes to the ANT post.
 3. **Capacitor:** solder the 100 pF across the BNC (center pin to shell).
-4. Zip-tie the toroid to the floor of the box. Screw the lid on.
+4. Zip-tie the toroid to the floor of the box: each tie goes down one slot inside the ring, under the floor, and back up the slot outside the ring. Screw the lid on.
 5. Tie the antenna wire through the three small holes on the box tab, then to the ANT post. Use the big hole on the other tab for a rope.
 
 ## Tune it
