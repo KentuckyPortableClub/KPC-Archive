@@ -16,6 +16,8 @@ The STL files work in any slicer: Orca, Cura, PrusaSlicer or Creality Print.
 | [6 m Moxon](moxon-6m/) | 2-element wire beam: X hub, corner caps, gap spacers |
 | [Wire winders](wire-winders/) | Three sizes with the KPC logo |
 | [Throw-line winder](throw-line-winder/) | Holds about 100 ft of throw line |
+| [Radial plate](radial-plate/) | 8 radial posts on a plate under any 3/8-24 mount |
+| [Mast kit](mast-kit/) | Guy rings, tensioners, wire clips and tip eyes for a pole |
 
 **New designs.** Most of these have not been test-printed yet. Print one part and check the fit before you print the set, and tell us what needs changing.
 
