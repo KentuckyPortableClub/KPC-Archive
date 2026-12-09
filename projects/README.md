@@ -14,6 +14,8 @@ The STL files work in any slicer: Orca, Cura, PrusaSlicer or Creality Print.
 | [Powerpole 6-port block](powerpole-block/) | One input, six outputs |
 | [Caps and coax tags](caps-and-tags/) | BNC and SO-239 dust caps, labels for your coax |
 
+Coming next: 6 m Moxon beam.
+
 Print settings that work on our CR-10S Pro V2: PETG, 0.2 mm layers, nozzle 240 °C (245 first layer), bed 80 °C, fan 30 to 50% (off for the first 3 layers).
 
 Questions: ask in the club.
